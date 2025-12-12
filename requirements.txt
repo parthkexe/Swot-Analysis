@@ -1,0 +1,10 @@
+streamlit
+yfinance
+pandas
+requests
+beautifulsoup4
+lxml
+nltk
+tqdm
+python-dateutil
+matplotlib
